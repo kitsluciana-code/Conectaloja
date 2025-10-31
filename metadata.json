@@ -1,0 +1,8 @@
+{
+  "name": "Connecta Loja",
+  "description": "An application to connect customers in physical stores with remote or in-person consultants via chat and voice, allowing them to find products in nearby stores and get expert assistance.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
